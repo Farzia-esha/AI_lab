@@ -1,0 +1,15 @@
+CONTENTS
+========
+01_Student_Record_Manager.pl
+02_Library_Book_Catalog.pl
+03_Contact_Book_Manager.pl
+04_Inventory_Stock_Manager.pl
+05_Attendance_Register.pl
+06_Dynamic_Counter_Menu.pl
+07_Color_Database_Operations.pl
+08_Course_Registration_System.pl
+09_Employee_Salary_Database.pl
+10_Task_Status_Manager.pl
+README_Bangla_Run_Instructions.txt
+
+প্রতিটি .pl ফাইলের একদম উপরে তার নিজস্ব Run/Input নির্দেশনা দেওয়া আছে।
