@@ -16,30 +16,25 @@ menu:-
 
 %add
 handle_choice("1"):-
-    write("Enter your task:"),
-    read_line_to_string(user_input, Task),
+    write("Enter your task:"), read_line_to_string(user_input, Task),
     assertz(todo(Task)),
     format('Added task: ~w ~n',[Task]),
     menu.
 
 %Remove
 handle_choice("2"):-
-    write('enter your task to remove:'),
-    read_line_to_string(user_input, Task),
+    write('enter your task to remove:'), read_line_to_string(user_input, Task),
     (retract(todo(Task))
         -> write('task remove'),nl
         ; write('task not found'),nl
     ),
-
     menu.
 
 %update task
 handle_choice("3"):-
-    write('Enter old task:'),
-    read_line_to_string(user_input, OldTask),
+    write('Enter old task:'), read_line_to_string(user_input, OldTask),
     (retract(todo(OldTask))
-        ->write('Enter new task:'),
-          read_line_to_string(user_input, NewTask),
+        ->write('Enter new task:'), read_line_to_string(user_input, NewTask),
           assertz(todo(NewTask)),
           write('Task updated'),nl
 
@@ -49,9 +44,7 @@ handle_choice("3"):-
 
 %show all
 handle_choice("4"):-
-    forall(
-        todo(Task),
-        format('- ~w ~n',[Task])
+    forall(todo(Task),format('- ~w ~n',[Task])
     ),
     menu.
 
