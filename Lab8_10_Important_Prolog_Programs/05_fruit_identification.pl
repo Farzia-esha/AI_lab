@@ -1,29 +1,3 @@
-/*
-===============================================================================
-LAB 8 - EXAM PRACTICE: FRUIT IDENTIFICATION EXPERT SYSTEM
-FILE: 05_fruit_identification.pl
-
-RUN IN SWI-PROLOG:
-  1. Open Command Prompt in this folder.
-  2. Type: swipl
-  3. Load: ?- [05_fruit_identification].
-  4. Start: ?- start.
-  5. Answer each question with y. or n. (include the period).
-  6. Run start. again to test another case.
-  7. Exit: ?- halt.
-
-INPUT: y. = YES, n. = NO.
-OUTPUT: The matching fruit or "No matching rule found."
-
-PRACTISED CONCEPTS:
-  Rule-based expert system, facts, rules, backward chaining, dynamic
-  predicate known/2, assertz/1, retractall/1, and user interaction.
-
-This is an exam-practice example. The additional domains are practice twists
-based on Lab 8's Prolog expert-system pattern, not claims from the lecture.
-===============================================================================
-*/
-
 :- dynamic known/2.
 
 start :-
